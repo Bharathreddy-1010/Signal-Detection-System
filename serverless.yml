@@ -1,0 +1,12 @@
+service: mass-hiring-signal-detector
+
+frameworkVersion: "3"
+
+provider:
+  name: aws
+  runtime: python3.11
+  region: us-east-1
+
+functions:
+  detectSignals:
+    handler: handler.lambda_handler
