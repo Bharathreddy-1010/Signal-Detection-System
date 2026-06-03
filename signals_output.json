@@ -1,0 +1,54 @@
+[
+  {
+    "company": "Cognizant",
+    "signal_type": "very_large_hiring_wave",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX1JJN3Q2Z1JKeVRqbXpDSWJid1oteThWTk5lbGQ1anhSWGNab1hLbjZkQkpXdEpLVzBwNldBbzNRS3ZCbW9janlzSFFrazZiNVFDMks4THRURlpJZ0gxS0pZNkRzMDFFdTU2NkxuazQ2YWIwdTVCQ3dXZ0JLcy1DSGNaMVdyRVFUdHdjUkRGdEtRdlVoc1FMWUprZEh1SnNZd0F1SUkxZw?oc=5",
+    "matched_keywords": [
+      "hiring"
+    ],
+    "signal_score": 78,
+    "detected_at": "2026-06-03T17:45:14+00:00",
+    "reason": "matched hiring language: hiring; found 20,000+ hiring-related number"
+  },
+  {
+    "company": "Cognizant",
+    "signal_type": "very_large_hiring_wave",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNy02a0NSem1CaWpPODhURXhaWFRrR01DMS00TzQ5d2V4MjR1aTQ3enMtN3EyRGw2MDA0SDJWbXNDUFhPSVFaMTBkd0VpdzNHOVR5XzM3cnFFN2p6N2Nqa05Ka0VDajdESGZOc1k5aEtFUElsLWhWbWF3UjRuVkxvXzhSV3Uzekt4SmlnRFRnbklWbkFMU3hZNFpOdnYxT0RhdTZrWU8yM1FpaE16dzQxM29kNDBFWDhqSENBU0JkVFM1dzdFS2pwXzFNckdEWjBMNnp2TA?oc=5",
+    "matched_keywords": [],
+    "signal_score": 64,
+    "detected_at": "2026-06-03T17:45:14+00:00",
+    "reason": "found 20,000+ hiring-related number"
+  },
+  {
+    "company": "Cognizant",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUp3TkJJWWhqdzNfejNadTkxc3pJQU5SaXFyUS00LVV2aWNJS2xpYURyVndpVVozdUt2NHBXQVJxWUJMM29UbHpsVW9WYlRGMVN3aEMyYzQ2eW40cEV1bzRIWXFKRlhpN2doaHhOaGNVdGxrWnZQMVhPLXR1Ykd3d2JOdzVKRS1HVWgtOEF1WU1FeVlwdlNZVXlTR1J0cVY5dGw3b0RjZVdkbzBJalgyMDgxNmxHNE52SmV5VDF0UldXUQ?oc=5",
+    "matched_keywords": [
+      "expand",
+      "hiring"
+    ],
+    "signal_score": 54,
+    "detected_at": "2026-06-03T17:45:14+00:00",
+    "reason": "matched hiring language: expand, hiring"
+  },
+  {
+    "company": "Infosys",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRktGeWd4aDdMX3VvNHMyZ3Q5T1dXeE5kNGhmU20xYUkybXdYWUxSZ05Pc3c4UldFQ0wxTW5GTTN5cnMwWGVKdkVIbms0QU9wQnJmWWpGaHV3N2dKVXhEdWR1SnR5Y1pLam12eEZMT3diQm9FSlg3blF6bjlva1hZb2NLNUtBNnZKUV9LMnNLVWgwQ0UwX3VlY2c0LTdfMXIxdnFzaFRTQjlmV3VHbzhkUTcxb3bSAboBQVVfeXFMTWdtWWlFRFFfNkNJUHZhbmtIM1V2cHh0TzVBa0hhMU5pVEtNUXdBUkRoa3VrcXhVbk43SndEcXBjajl0Rm5yc2NPZVZST2hTaEFZTXlrX2hzUGFGYklNZlBGVmFlNndiSVhJcjE4blIxMFZyM2w5S2xhRkdRTmJZcmZxd0pfdG9xR1dqaTdsQnhGb05GczM4Z3RlX1NzVTYxcUNRd1pXajVEbU9GUHIxdXZRYXpsWlRFbkpn?oc=5",
+    "matched_keywords": [],
+    "signal_score": 35,
+    "detected_at": "2026-06-03T17:45:14+00:00",
+    "reason": "found 30 hiring-related number"
+  },
+  {
+    "company": "Zoho",
+    "signal_type": "mass_hiring",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa28wMmhCUWpobzhVUjg2TkxiaVgzN3plLXpDUHk5aWRheW55SUtHaXNkOFgyN0tpTW05UTVXT2Rzam1KRmo1UUZfSFpfTnNOdWNCR1JvaGl3YzlHM2xFbDlMNUFQellrUWwwaXE0dk15cWpoZHhCREtkMW56Y3prdWxQOTQzMXRJYS00Uy1IOGZMYnIxOGc4Tg?oc=5",
+    "matched_keywords": [
+      "expansion"
+    ],
+    "signal_score": 35,
+    "detected_at": "2026-06-03T17:45:14+00:00",
+    "reason": "matched hiring language: expansion"
+  }
+]
